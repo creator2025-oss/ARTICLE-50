@@ -1,0 +1,19 @@
+# EU AI Act Article 50 Validator Dependencies
+# PyRIT Framework + GROQ API Integration
+
+# Core PyRIT Framework
+pyrit-framework>=0.9.0
+
+# HTTP Client for GROQ API
+aiohttp>=3.8.0
+
+# Python Standard Libraries (usually included)
+asyncio
+ssl
+json
+os
+datetime
+logging
+re
+typing
+dataclasses
